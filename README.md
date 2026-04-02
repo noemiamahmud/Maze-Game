@@ -1,4 +1,4 @@
-# Telekinesis Therapy Game
+# Telekinesis Therapy Game - NeuroHack 2025 Project Redo
 
 Browser-based telekinesis training game prototype using MediaPipe hand tracking, a live corner camera preview, attention monitoring, and a TouchDesigner/VCV Rack bridge path.
 
