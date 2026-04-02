@@ -2,7 +2,7 @@
 
 Browser-based telekinesis training game prototype using MediaPipe hand tracking, a live corner camera preview, attention monitoring, and a TouchDesigner/VCV Rack bridge path.
 
-The interaction is framed as a therapeutic-style focus and coordination exercise, not a medical product or validated treatment.
+The interaction is ADHD therapeutic-style focused and coordination exercise, not a medical product or validated treatment.
 
 ## What It Does
 
